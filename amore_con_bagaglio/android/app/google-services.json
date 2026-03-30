@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928274177106",
+    "project_id": "amoreconbagaglio",
+    "storage_bucket": "amoreconbagaglio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928274177106:android:08ca355bd74d7ff90d138b",
+        "android_client_info": {
+          "package_name": "com.example.amore_con_bagaglio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBywQHuuAHm7bKCocb0HJhcRbMqm3KCyw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
